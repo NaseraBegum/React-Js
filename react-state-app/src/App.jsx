@@ -5,7 +5,7 @@ function App() {
  
   return (
     <>
-  <LudoBoard/>
+  {/* <LudoBoard/> */}
   <Todolist/>
     </>
   )
