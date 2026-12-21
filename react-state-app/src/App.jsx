@@ -1,14 +1,18 @@
-import './App.css'
-import LudoBoard from './LudoBoard'
-import Todolist from './Todo'
+import './App.css';
+import Lottery from './Lottery';
+import { sum } from './helper';
+
 function App() {
- 
-  return (
-    <>
-  {/* <LudoBoard/> */}
-  <Todolist/>
-    </>
-  )
+
+    function checkWinning(ticket) {
+        return sum(ticket) === 15;
+    }
+
+    return (
+        <>
+            <Lottery n={3} isWinningTicket={checkWinning} />
+        </>
+    );
 }
 
-export default App
+export default App;
