@@ -1,16 +1,12 @@
+
 import './App.css';
-import Lottery from './Lottery';
-import { sum } from './helper';
+import Comment from './Comment';
+import Joker from './Joker';
 
 function App() {
-
-    function checkWinning(ticket) {
-        return sum(ticket) === 15;
-    }
-
     return (
         <>
-            <Lottery n={3} isWinningTicket={checkWinning} />
+            <Comment />
         </>
     );
 }
